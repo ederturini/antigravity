@@ -1,0 +1,18 @@
+# Ignorar pastas de sistema e pacotes
+node_modules/
+dist/
+build/
+.env
+
+# Arquivos do OS
+.DS_Store
+Thumbs.db
+
+# Configurações de IDE e Antigravity (que podem conter segredos)
+.gemini/
+.idea/
+.vscode/
+mcp_config.json
+
+# Workflows temporários ou dumps brutos (opcional)
+*.tmp.json
